@@ -1,0 +1,425 @@
+- generic [active] [ref=e1]:
+  - banner [ref=e2]:
+    - generic [ref=e3]:
+      - link "ChatGPT" [ref=e4] [cursor=pointer]:
+        - /url: /
+      - navigation [ref=e9]:
+        - link "Home" [ref=e11] [cursor=pointer]:
+          - /url: /
+        - link "Docs" [ref=e13] [cursor=pointer]:
+          - /url: /docs
+        - link "Use cases" [ref=e15] [cursor=pointer]:
+          - /url: /use-cases
+        - link "Resources" [ref=e17] [cursor=pointer]:
+          - /url: /resources
+      - generic [ref=e18]:
+        - button "Start searching" [ref=e19] [cursor=pointer]
+        - link "Try ChatGPT" [ref=e27] [cursor=pointer]:
+          - /url: https://chatgpt.com/
+        - button "Toggle light and dark theme" [ref=e32] [cursor=pointer]
+  - navigation "Docs sections" [ref=e36]:
+    - link "Overview" [ref=e37] [cursor=pointer]:
+      - /url: /docs
+    - link "Features" [ref=e40] [cursor=pointer]:
+      - /url: /docs/features
+    - link "Configuration" [ref=e42] [cursor=pointer]:
+      - /url: /docs/configuration
+    - link "Developers" [ref=e44] [cursor=pointer]:
+      - /url: /docs/developers
+    - link "Security" [ref=e46] [cursor=pointer]:
+      - /url: /docs/security-administration
+    - link "Administration" [ref=e48] [cursor=pointer]:
+      - /url: /docs/administration
+  - generic [ref=e51]:
+    - navigation [ref=e53]:
+      - list [ref=e55]:
+        - listitem [ref=e56]:
+          - link "Home" [ref=e57] [cursor=pointer]:
+            - /url: /docs
+      - generic [ref=e59]:
+        - heading "Get started" [level=3] [ref=e60]
+        - list [ref=e61]:
+          - listitem [ref=e62]:
+            - link "Quickstart" [ref=e63] [cursor=pointer]:
+              - /url: /docs/quickstart
+          - listitem [ref=e65]:
+            - link "Use ChatGPT" [ref=e66] [cursor=pointer]:
+              - /url: /docs/use-chatgpt
+          - listitem [ref=e68]:
+            - link "Get started with Work" [ref=e69] [cursor=pointer]:
+              - /url: /docs/get-started-with-work
+          - listitem [ref=e71]:
+            - link "Import from another agent" [ref=e72] [cursor=pointer]:
+              - /url: /docs/import
+      - generic [ref=e74]:
+        - heading "Foundations" [level=3] [ref=e75]
+        - list [ref=e76]:
+          - listitem [ref=e77]:
+            - link "Prompting" [ref=e78] [cursor=pointer]:
+              - /url: /docs/prompting
+          - listitem [ref=e80]:
+            - link "Personalize ChatGPT" [ref=e81] [cursor=pointer]:
+              - /url: /docs/personalize
+          - listitem [ref=e83]:
+            - link "Skills & Plugins" [ref=e84] [cursor=pointer]:
+              - /url: /docs/skills-and-plugins
+          - listitem [ref=e86]:
+            - link "Permissions" [ref=e87] [cursor=pointer]:
+              - /url: /docs/permission-modes
+      - generic [ref=e89]:
+        - heading "Explore" [level=3] [ref=e90]
+        - list [ref=e91]:
+          - listitem [ref=e92]:
+            - link "What's new" [ref=e93] [cursor=pointer]:
+              - /url: /docs/whats-new
+          - listitem [ref=e95]:
+            - link "Models" [ref=e96] [cursor=pointer]:
+              - /url: /docs/models
+          - listitem [ref=e98]:
+            - link "Pricing" [ref=e99] [cursor=pointer]:
+              - /url: /docs/pricing
+          - listitem [ref=e101]:
+            - link "Glossary" [ref=e102] [cursor=pointer]:
+              - /url: /docs/glossary
+      - generic [ref=e104]:
+        - heading "Available on" [level=3] [ref=e105]
+        - list [ref=e106]:
+          - listitem [ref=e107]:
+            - link "ChatGPT desktop app" [ref=e108] [cursor=pointer]:
+              - /url: /docs/app
+          - listitem [ref=e110]:
+            - link "ChatGPT on the web" [ref=e111] [cursor=pointer]:
+              - /url: /docs/web
+          - listitem [ref=e113]:
+            - link "Codex CLI" [ref=e114] [cursor=pointer]:
+              - /url: /docs/codex/cli
+          - listitem [ref=e116]:
+            - link "Codex IDE extension" [ref=e117] [cursor=pointer]:
+              - /url: /docs/codex/ide
+          - listitem [ref=e119]:
+            - link "Codex cloud" [ref=e120] [cursor=pointer]:
+              - /url: /docs/cloud
+      - generic [ref=e122]:
+        - heading "Releases" [level=3] [ref=e123]
+        - list [ref=e124]:
+          - listitem [ref=e125]:
+            - link "Changelog" [ref=e126] [cursor=pointer]:
+              - /url: /docs/changelog
+          - listitem [ref=e128]:
+            - link "Feature Maturity" [ref=e129] [cursor=pointer]:
+              - /url: /docs/feature-maturity
+          - listitem [ref=e131]:
+            - link "Open Source" [ref=e132] [cursor=pointer]:
+              - /url: /docs/open-source
+    - main [ref=e134]:
+      - article [ref=e138]:
+        - generic [ref=e139]:
+          - region [ref=e140]:
+            - generic [ref=e141]:
+              - paragraph [ref=e142]: Codex CLI
+              - heading "Inspect, edit, and run code from your terminal" [level=1] [ref=e143]
+              - paragraph [ref=e144]: Inspect code, make changes, run commands, and automate repeatable work without leaving your terminal.
+              - generic [ref=e145]:
+                - link [ref=e147] [cursor=pointer]:
+                  - /url: "#getting-started"
+                - link [ref=e152] [cursor=pointer]:
+                  - /url: /docs/developer-commands?surface=cli
+            - generic [ref=e164]:
+              - generic [ref=e165]: $ codex
+              - generic [ref=e166]:
+                - text: "╭──────────────────────────────────────────────────╮ │ >_ OpenAI Codex │ │ │ │ model:"
+                - generic [ref=e167]: gpt-5.6-sol medium
+                - text: "/model to change │ │ directory: ~/code │ ╰──────────────────────────────────────────────────╯ To get started, describe a task or try one of these commands: /init - create an AGENTS.md file with instructions for Codex /status - show current session configuration /permissions - choose what Codex is allowed to do /model - choose what model and reasoning effort to use /review - review any changes and find issues"
+              - generic [ref=e168]: › Improve documentation in @filename
+              - generic [ref=e170]: 100% context left · ? for shortcuts
+          - region "Codex CLI advantages" [ref=e171]:
+            - generic [ref=e172]:
+              - article [ref=e173]:
+                - text: "01"
+                - heading "Work against your local repository" [level=2] [ref=e174]
+                - paragraph [ref=e175]: Let Codex inspect files, make edits, and run the tools already installed on your machine.
+              - article [ref=e176]:
+                - text: "02"
+                - heading "Stay in control" [level=2] [ref=e177]
+                - paragraph [ref=e178]: Choose the model, reasoning effort, permissions, and commands that fit the task.
+              - article [ref=e179]:
+                - text: "03"
+                - heading "Compose with scripts and CI" [level=2] [ref=e180]
+                - paragraph [ref=e181]: Use Codex interactively or call codex exec from repeatable workflows and pipelines.
+          - region [ref=e182]:
+            - generic [ref=e183]:
+              - generic [ref=e184]:
+                - paragraph [ref=e185]: Quickstart
+                - heading "Get started with Codex CLI" [level=2] [ref=e186]
+                - paragraph [ref=e187]: Install Codex, sign in, and run your first task from a project directory.
+              - generic [ref=e188]:
+                - list [ref=e189]:
+                  - listitem [ref=e190]:
+                    - generic [ref=e191]: "1"
+                    - heading "Install Codex" [level=3] [ref=e192]
+                    - generic [ref=e195]:
+                      - group "Choose an install method" [ref=e198]:
+                        - radio "macOS/Linux" [checked] [ref=e199] [cursor=pointer]
+                        - radio "Windows" [ref=e200] [cursor=pointer]
+                        - radio "npm" [ref=e201] [cursor=pointer]
+                        - radio "Homebrew" [ref=e202] [cursor=pointer]
+                      - paragraph [ref=e203]: Install the Codex CLI with the standalone installer for macOS and Linux.
+                      - generic [ref=e204]:
+                        - generic [ref=e205]:
+                          - paragraph [ref=e206]: Install Codex
+                          - generic [ref=e209]:
+                            - button "Copy macOS/Linux install command" [ref=e211] [cursor=pointer]
+                            - code [ref=e219]:
+                              - generic [ref=e220]: curl -fsSL https://chatgpt.com/codex/install.sh | sh
+                        - generic [ref=e221]:
+                          - paragraph [ref=e222]: Update Codex
+                          - generic [ref=e225]:
+                            - button "Copy macOS/Linux update command" [ref=e227] [cursor=pointer]
+                            - code [ref=e235]:
+                              - generic [ref=e236]: curl -fsSL https://chatgpt.com/codex/install.sh | sh
+                  - listitem [ref=e237]:
+                    - generic [ref=e238]: "2"
+                    - heading "Run Codex and sign in" [level=3] [ref=e239]
+                    - generic [ref=e240]:
+                      - paragraph [ref=e241]:
+                        - text: Open a project directory and run
+                        - code [ref=e242]: codex
+                        - text: . The first time you run Codex, choose
+                        - strong [ref=e243]: Sign in with ChatGPT
+                        - text: or another available sign-in method.
+                      - link "Review authentication options" [ref=e244] [cursor=pointer]:
+                        - /url: /docs/auth
+                  - listitem [ref=e245]:
+                    - generic [ref=e246]: "3"
+                    - heading "Start your first task" [level=3] [ref=e247]
+                    - generic [ref=e248]:
+                      - paragraph [ref=e249]: Describe what you want to accomplish. For example, ask Codex to explain the project, make a focused change, or help debug an issue.
+                      - code [ref=e251]: Tell me about this project
+                      - paragraph [ref=e252]:
+                        - text: Create Git checkpoints before and after a task so you can revert changes. See the
+                        - link "best practices" [ref=e253] [cursor=pointer]:
+                          - /url: /guides/best-practices
+                        - text: .
+                - navigation "Codex CLI next steps" [ref=e254]:
+                  - paragraph [ref=e255]: Next steps
+                  - list [ref=e256]:
+                    - listitem [ref=e257]:
+                      - link "Explore the CLI reference" [ref=e258] [cursor=pointer]:
+                        - /url: /docs/developer-commands?surface=cli
+                    - listitem [ref=e259]:
+                      - link "Configure Codex" [ref=e260] [cursor=pointer]:
+                        - /url: /docs/configuration?surface=cli
+                    - listitem [ref=e261]:
+                      - link "Automate with codex exec" [ref=e262] [cursor=pointer]:
+                        - /url: /docs/non-interactive-mode
+          - region [ref=e263]:
+            - generic [ref=e264]:
+              - heading "See what Codex CLI can do" [level=2] [ref=e265]
+              - paragraph [ref=e266]: Use one focused terminal loop for interactive work, automation, review, and delegation.
+            - generic [ref=e267]:
+              - article [ref=e268]:
+                - generic [ref=e269]:
+                  - text: "01"
+                  - heading "Keep the coding loop in your terminal" [level=3] [ref=e270]
+                  - paragraph [ref=e271]: Start Codex in a repository to explore unfamiliar code, plan a change, edit files, and run your local development tools. Steer the active turn, inspect commands and diffs as they appear, and keep follow-up work in the same session.
+                  - link "Learn more" [ref=e272] [cursor=pointer]:
+                    - /url: /docs/developer-commands?surface=cli
+                - img "Codex CLI inspecting a repository, editing code, and running tests in a terminal" [ref=e277]:
+                  - generic [ref=e281]:
+                    - generic [ref=e282]:
+                      - generic [ref=e283]: ">_"
+                      - generic [ref=e284]: OpenAI Codex
+                      - generic [ref=e285]: (v0.143.0)
+                    - generic [ref=e286]:
+                      - generic [ref=e287]: "model:"
+                      - generic [ref=e288]:
+                        - strong [ref=e289]: gpt-5.6-sol medium
+                        - generic [ref=e290]: /model to change
+                      - generic [ref=e291]: "directory:"
+                      - strong [ref=e292]: ~/code/my-app
+              - article [ref=e293]:
+                - generic [ref=e294]:
+                  - text: "02"
+                  - heading "Use skills and plugins" [level=3] [ref=e295]
+                  - paragraph [ref=e296]: Package repeatable instructions as skills, then add plugins to connect Codex to your team's tools and data without leaving the CLI.
+                  - link "Learn more" [ref=e297] [cursor=pointer]:
+                    - /url: /docs/skills-and-plugins?surface=cli
+                - img "Skills, plugins, and connected developer tools available in Codex CLI" [ref=e302]:
+                  - generic [ref=e305]:
+                    - generic [ref=e306]: zsh — plugins
+                    - generic [ref=e311]:
+                      - paragraph [ref=e312]: Plugins
+                      - paragraph [ref=e313]: Browse plugins from available marketplaces.
+                      - paragraph [ref=e314]: Installed 17 of 1751 available plugins.
+                      - generic [ref=e315]:
+                        - generic [ref=e316]: "[All Plugins]"
+                        - generic [ref=e317]: Installed (17)
+                        - generic [ref=e318]: OpenAI Curated
+                        - generic [ref=e319]: Workspace
+                        - generic [ref=e320]: Shared with me
+                        - generic [ref=e321]: openai-primary-runtime
+                        - generic [ref=e322]: Add Marketplace
+                      - paragraph [ref=e323]: Type to search plugins
+                      - generic [ref=e324]:
+                        - generic [ref=e325]:
+                          - generic [ref=e326]: ›
+                          - generic [ref=e327]: "[-] [Beta] Workspace agents"
+                          - generic [ref=e328]: Installed
+                          - generic [ref=e329]: Press Enter to view plugin details.
+                        - generic [ref=e330]:
+                          - generic [ref=e331]: "[*] Build Web Apps"
+                          - generic [ref=e332]: Installed · OpenAI Curated
+                          - generic [ref=e333]: Build frontend-focused web apps with browser testing
+                        - generic [ref=e334]:
+                          - generic [ref=e335]: "[-] Default templates"
+                          - generic [ref=e336]: Installed · OpenAI Curated
+                          - generic [ref=e337]: Default templates for documents, spreadsheets, and slides
+                        - generic [ref=e338]:
+                          - generic [ref=e339]: "[*] Documents"
+                          - generic [ref=e340]: Installed · openai-primary-runtime
+                          - generic [ref=e341]: Create and edit document artifacts
+                        - generic [ref=e342]:
+                          - generic [ref=e343]: "[*] GitHub"
+                          - generic [ref=e344]: Installed · OpenAI Curated
+                          - generic [ref=e345]: Triage PRs, issues, CI, and publish flows
+                        - generic [ref=e346]:
+                          - generic [ref=e347]: "[*] Gmail"
+                          - generic [ref=e348]: Installed · OpenAI Curated
+                          - generic [ref=e349]: Read and manage Gmail
+                        - generic [ref=e350]:
+                          - generic [ref=e351]: "[*] Google Calendar"
+                          - generic [ref=e352]: Installed · OpenAI Curated
+                          - generic [ref=e353]: Manage Google Calendar events and schedules
+                        - generic [ref=e354]:
+                          - generic [ref=e355]: "[-] Google Drive"
+                          - generic [ref=e356]: Installed · OpenAI Curated
+                          - generic [ref=e357]: Work across Drive, Docs, Sheets, and Slides
+              - article [ref=e358]:
+                - generic [ref=e359]:
+                  - text: "03"
+                  - heading "Review changes before they ship" [level=3] [ref=e360]
+                  - paragraph [ref=e361]: Run a dedicated review against uncommitted changes, a commit, or a base branch. Codex reports prioritized findings without modifying your working tree, so you can address risks before you commit or open a pull request.
+                  - link "Learn more" [ref=e362] [cursor=pointer]:
+                    - /url: /docs/code-review?surface=cli
+                - img "Codex CLI reporting prioritized findings from a local code review" [ref=e367]:
+                  - generic [ref=e371]:
+                    - paragraph [ref=e372]: Select a review preset
+                    - generic [ref=e373]:
+                      - generic [ref=e374]:
+                        - generic [ref=e375]: ›
+                        - generic [ref=e376]: "1."
+                        - generic [ref=e377]: Review against a base branch(PR Style)
+                      - generic [ref=e378]:
+                        - generic [ref=e379]: "2."
+                        - generic [ref=e380]: Review uncommitted changes
+                      - generic [ref=e381]:
+                        - generic [ref=e382]: "3."
+                        - generic [ref=e383]: Review a commit
+                      - generic [ref=e384]:
+                        - generic [ref=e385]: "4."
+                        - generic [ref=e386]: Custom review instructions
+          - region [ref=e387]:
+            - generic [ref=e388]:
+              - heading "Build a terminal workflow around Codex" [level=2] [ref=e389]
+              - paragraph [ref=e390]: Learn about the CLI features you can use to resume sessions, add visual and web context, split up complex work, and connect Codex to your development tools.
+            - generic [ref=e391]:
+              - link "01 codex resume Return to a saved session Reopen a recent conversation from the current repository, or search across local sessions when you need to return to older work." [ref=e392] [cursor=pointer]:
+                - /url: /docs/developer-commands?surface=cli#codex-resume
+                - generic [ref=e393]:
+                  - generic [ref=e394]: "01"
+                  - code [ref=e395]: codex resume
+                - heading "Return to a saved session" [level=3] [ref=e396]
+                - paragraph [ref=e397]: Reopen a recent conversation from the current repository, or search across local sessions when you need to return to older work.
+              - link "02 codex --image Bring visual context into the prompt Pass an error screenshot, architecture diagram, or design reference with the first prompt, or paste an image into the interactive composer." [ref=e400] [cursor=pointer]:
+                - /url: /docs/image-inputs?surface=cli
+                - generic [ref=e401]:
+                  - generic [ref=e402]: "02"
+                  - code [ref=e403]: codex --image
+                - heading "Bring visual context into the prompt" [level=3] [ref=e404]
+                - paragraph [ref=e405]: Pass an error screenshot, architecture diagram, or design reference with the first prompt, or paste an image into the interactive composer.
+              - link "03 subagents Split up a larger investigation Ask Codex to delegate focused work to specialized agents, then bring their findings back into the main terminal session." [ref=e408] [cursor=pointer]:
+                - /url: /docs/agent-configuration/subagents
+                - generic [ref=e409]:
+                  - generic [ref=e410]: "03"
+                  - code [ref=e411]: subagents
+                - heading "Split up a larger investigation" [level=3] [ref=e412]
+                - paragraph [ref=e413]: Ask Codex to delegate focused work to specialized agents, then bring their findings back into the main terminal session.
+              - link "04 codex --search Search for current context Switch a run to live web search when a task depends on current releases, documentation, or external behavior. Search activity stays visible in the transcript." [ref=e416] [cursor=pointer]:
+                - /url: /docs/web-search?surface=cli
+                - generic [ref=e417]:
+                  - generic [ref=e418]: "04"
+                  - code [ref=e419]: codex --search
+                - heading "Search for current context" [level=3] [ref=e420]
+                - paragraph [ref=e421]: Switch a run to live web search when a task depends on current releases, documentation, or external behavior. Search activity stays visible in the transcript.
+              - link "05 codex cloud Move work to Codex cloud Browse active and completed tasks, submit work to a configured environment, and apply the result to your local repository from the terminal." [ref=e424] [cursor=pointer]:
+                - /url: /docs/cloud#use-codex-cloud-from-the-cli
+                - generic [ref=e425]:
+                  - generic [ref=e426]: "05"
+                  - code [ref=e427]: codex cloud
+                - heading "Move work to Codex cloud" [level=3] [ref=e428]
+                - paragraph [ref=e429]: Browse active and completed tasks, submit work to a configured environment, and apply the result to your local repository from the terminal.
+              - link "06 codex mcp Connect external tools with MCP Add local or remote MCP servers, authenticate when needed, and inspect the tools available to the current session before Codex uses them." [ref=e432] [cursor=pointer]:
+                - /url: /docs/extend/mcp?surface=cli
+                - generic [ref=e433]:
+                  - generic [ref=e434]: "06"
+                  - code [ref=e435]: codex mcp
+                - heading "Connect external tools with MCP" [level=3] [ref=e436]
+                - paragraph [ref=e437]: Add local or remote MCP servers, authenticate when needed, and inspect the tools available to the current session before Codex uses them.
+              - link "07 /permissions Set the boundaries for each run Choose when Codex can edit files or run commands without asking, and inspect the active sandbox and writable roots before you continue." [ref=e440] [cursor=pointer]:
+                - /url: /docs/agent-approvals-security
+                - generic [ref=e441]:
+                  - generic [ref=e442]: "07"
+                  - code [ref=e443]: /permissions
+                - heading "Set the boundaries for each run" [level=3] [ref=e444]
+                - paragraph [ref=e445]: Choose when Codex can edit files or run commands without asking, and inspect the active sandbox and writable roots before you continue.
+              - link "08 codex completion Fit Codex to your terminal Generate completions for your shell, choose a syntax theme, and open longer prompts in the editor configured by VISUAL or EDITOR." [ref=e448] [cursor=pointer]:
+                - /url: /docs/cli-customization
+                - generic [ref=e449]:
+                  - generic [ref=e450]: "08"
+                  - code [ref=e451]: codex completion
+                - heading "Fit Codex to your terminal" [level=3] [ref=e452]
+                - paragraph [ref=e453]: Generate completions for your shell, choose a syntax theme, and open longer prompts in the editor configured by VISUAL or EDITOR.
+          - region [ref=e456]:
+            - generic [ref=e457]:
+              - heading "Use Codex CLI when…" [level=2] [ref=e458]
+              - generic [ref=e459]:
+                - generic [ref=e460]:
+                  - heading "You work from the terminal" [level=3] [ref=e461]
+                  - paragraph [ref=e462]: Explore, edit, and run a repository in one focused loop.
+                - generic [ref=e463]:
+                  - heading "You need scripting or CI" [level=3] [ref=e464]
+                  - paragraph [ref=e465]: Run a non-interactive command in a repeatable workflow.
+                - generic [ref=e466]:
+                  - heading "You want a local code review" [level=3] [ref=e467]
+                  - paragraph [ref=e468]: Inspect changes before you commit or open a pull request.
+                - generic [ref=e469]:
+                  - heading "You want to hand work to the cloud" [level=3] [ref=e470]
+                  - paragraph [ref=e471]: Launch a cloud task and return to the terminal later.
+          - generic [ref=e472]:
+            - heading "Other ChatGPT and Codex surfaces" [level=2] [ref=e473]
+            - navigation "ChatGPT and Codex surfaces" [ref=e474]:
+              - link [ref=e475] [cursor=pointer]:
+                - /url: /docs/app
+                - heading "Desktop app" [level=3] [ref=e479]
+                - paragraph [ref=e480]: Coordinate projects and long-running tasks on your desktop.
+              - link [ref=e483] [cursor=pointer]:
+                - /url: /docs/web
+                - heading "ChatGPT web" [level=3] [ref=e487]
+                - paragraph [ref=e488]: Research, analyze, and create from your browser.
+              - link [ref=e491] [cursor=pointer]:
+                - /url: /docs/codex/ide
+                - heading "IDE extension" [level=3] [ref=e495]
+                - paragraph [ref=e496]: Work with Codex beside the code in your editor.
+              - link [ref=e499] [cursor=pointer]:
+                - /url: /docs/cloud
+                - heading "Codex cloud" [level=3] [ref=e503]
+                - paragraph [ref=e504]: Run coding tasks in parallel cloud environments.
+  - generic:
+    - button "Ask AI" [ref=e507] [cursor=pointer]
+    - dialog [ref=e509]:
+      - banner [ref=e510]:
+        - heading "Docs agent" [level=2] [ref=e511]
+        - generic [ref=e512]:
+          - button "Start a new docs agent thread" [ref=e513] [cursor=pointer]
+          - button "Close docs agent" [ref=e516] [cursor=pointer]
+      - paragraph [ref=e521]: Loading docs agent...

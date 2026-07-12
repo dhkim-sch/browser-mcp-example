@@ -1,0 +1,246 @@
+- generic [active] [ref=e1]:
+  - banner [ref=e2]:
+    - generic [ref=e3]:
+      - link "ChatGPT" [ref=e4] [cursor=pointer]:
+        - /url: /
+      - navigation [ref=e9]:
+        - link "Home" [ref=e11] [cursor=pointer]:
+          - /url: /
+        - link "Docs" [ref=e13] [cursor=pointer]:
+          - /url: /docs
+        - link "Use cases" [ref=e15] [cursor=pointer]:
+          - /url: /use-cases
+        - link "Resources" [ref=e17] [cursor=pointer]:
+          - /url: /resources
+      - generic [ref=e18]:
+        - button "Start searching" [ref=e19] [cursor=pointer]
+        - link "Try ChatGPT" [ref=e27] [cursor=pointer]:
+          - /url: https://chatgpt.com/
+        - button "Toggle light and dark theme" [ref=e32] [cursor=pointer]
+  - navigation "Docs sections" [ref=e36]:
+    - link "Overview" [ref=e37] [cursor=pointer]:
+      - /url: /docs
+    - link "Features" [ref=e40] [cursor=pointer]:
+      - /url: /docs/features
+    - link "Configuration" [ref=e42] [cursor=pointer]:
+      - /url: /docs/configuration
+    - link "Developers" [ref=e44] [cursor=pointer]:
+      - /url: /docs/developers
+    - link "Security" [ref=e46] [cursor=pointer]:
+      - /url: /docs/security-administration
+    - link "Administration" [ref=e48] [cursor=pointer]:
+      - /url: /docs/administration
+  - generic [ref=e51]:
+    - navigation [ref=e53]:
+      - list [ref=e55]:
+        - listitem [ref=e56]:
+          - link "Home" [ref=e57] [cursor=pointer]:
+            - /url: /docs
+      - generic [ref=e59]:
+        - heading "Get started" [level=3] [ref=e60]
+        - list [ref=e61]:
+          - listitem [ref=e62]:
+            - link "Quickstart" [ref=e63] [cursor=pointer]:
+              - /url: /docs/quickstart
+          - listitem [ref=e65]:
+            - link "Use ChatGPT" [ref=e66] [cursor=pointer]:
+              - /url: /docs/use-chatgpt
+          - listitem [ref=e68]:
+            - link "Get started with Work" [ref=e69] [cursor=pointer]:
+              - /url: /docs/get-started-with-work
+          - listitem [ref=e71]:
+            - link "Import from another agent" [ref=e72] [cursor=pointer]:
+              - /url: /docs/import
+      - generic [ref=e74]:
+        - heading "Foundations" [level=3] [ref=e75]
+        - list [ref=e76]:
+          - listitem [ref=e77]:
+            - link "Prompting" [ref=e78] [cursor=pointer]:
+              - /url: /docs/prompting
+          - listitem [ref=e80]:
+            - link "Personalize ChatGPT" [ref=e81] [cursor=pointer]:
+              - /url: /docs/personalize
+          - listitem [ref=e83]:
+            - link "Skills & Plugins" [ref=e84] [cursor=pointer]:
+              - /url: /docs/skills-and-plugins
+          - listitem [ref=e86]:
+            - link "Permissions" [ref=e87] [cursor=pointer]:
+              - /url: /docs/permission-modes
+      - generic [ref=e89]:
+        - heading "Explore" [level=3] [ref=e90]
+        - list [ref=e91]:
+          - listitem [ref=e92]:
+            - link "What's new" [ref=e93] [cursor=pointer]:
+              - /url: /docs/whats-new
+          - listitem [ref=e95]:
+            - link "Models" [ref=e96] [cursor=pointer]:
+              - /url: /docs/models
+          - listitem [ref=e98]:
+            - link "Pricing" [ref=e99] [cursor=pointer]:
+              - /url: /docs/pricing
+          - listitem [ref=e101]:
+            - link "Glossary" [ref=e102] [cursor=pointer]:
+              - /url: /docs/glossary
+      - generic [ref=e104]:
+        - heading "Available on" [level=3] [ref=e105]
+        - list [ref=e106]:
+          - listitem [ref=e107]:
+            - link "ChatGPT desktop app" [ref=e108] [cursor=pointer]:
+              - /url: /docs/app
+          - listitem [ref=e110]:
+            - link "ChatGPT on the web" [ref=e111] [cursor=pointer]:
+              - /url: /docs/web
+          - listitem [ref=e113]:
+            - link "Codex CLI" [ref=e114] [cursor=pointer]:
+              - /url: /docs/codex/cli
+          - listitem [ref=e116]:
+            - link "Codex IDE extension" [ref=e117] [cursor=pointer]:
+              - /url: /docs/codex/ide
+          - listitem [ref=e119]:
+            - link "Codex cloud" [ref=e120] [cursor=pointer]:
+              - /url: /docs/cloud
+      - generic [ref=e122]:
+        - heading "Releases" [level=3] [ref=e123]
+        - list [ref=e124]:
+          - listitem [ref=e125]:
+            - link "Changelog" [ref=e126] [cursor=pointer]:
+              - /url: /docs/changelog
+          - listitem [ref=e128]:
+            - link "Feature Maturity" [ref=e129] [cursor=pointer]:
+              - /url: /docs/feature-maturity
+          - listitem [ref=e131]:
+            - link "Open Source" [ref=e132] [cursor=pointer]:
+              - /url: /docs/open-source
+    - main [ref=e134]:
+      - article [ref=e138]:
+        - generic [ref=e139]:
+          - region [ref=e140]:
+            - generic [ref=e141]:
+              - heading "Overview" [level=1] [ref=e142]
+              - paragraph [ref=e143]: Start with a goal, idea, or task. ChatGPT can gather context, take action, and produce something useful.
+              - generic [ref=e144]:
+                - link [ref=e146] [cursor=pointer]:
+                  - /url: /docs/quickstart
+                - link "Explore use cases" [ref=e150] [cursor=pointer]:
+                  - /url: /use-cases
+            - generic [ref=e153]:
+              - img "ChatGPT new task screen with projects, chats, and task composer" [ref=e156]:
+                - generic [ref=e157]:
+                  - complementary [ref=e158]:
+                    - paragraph [ref=e166]: ChatGPTWork
+                    - list [ref=e167]:
+                      - listitem [ref=e168]:
+                        - generic [ref=e171]: New task
+                      - listitem [ref=e172]:
+                        - generic [ref=e175]: Plugins
+                      - listitem [ref=e176]:
+                        - generic [ref=e179]: Scheduled
+                    - generic [ref=e180]:
+                      - generic [ref=e181]:
+                        - heading [level=3] [ref=e182]: Projects
+                        - list [ref=e183]:
+                          - listitem [ref=e184]:
+                            - generic [ref=e187]: Codex
+                          - listitem [ref=e188]:
+                            - generic [ref=e189]: New app launch
+                            - generic [ref=e190]: 4h
+                          - listitem [ref=e191]:
+                            - generic [ref=e192]: Implement dark mode
+                            - generic [ref=e193]: 8h
+                          - listitem [ref=e194]:
+                            - generic [ref=e197]: ChatGPT
+                          - listitem [ref=e198]:
+                            - generic [ref=e199]: Voice mode shortcuts
+                            - generic [ref=e200]: 2h
+                      - generic [ref=e201]:
+                        - heading [level=3] [ref=e202]: Chats
+                        - list [ref=e203]:
+                          - listitem [ref=e204]:
+                            - generic [ref=e205]: Summarize latest Slack messages
+                            - generic [ref=e206]: 1h
+                          - listitem [ref=e207]:
+                            - generic [ref=e208]: Analyze product usage
+                            - generic [ref=e209]: 3h
+                  - generic [ref=e210]:
+                    - generic [ref=e211]: New task
+                    - generic [ref=e213]:
+                      - heading [level=2] [ref=e214]: What should we get done?
+                      - generic [ref=e215]:
+                        - generic [ref=e216]: Choose project
+                        - generic [ref=e220]:
+                          - paragraph [ref=e221]: Do anything
+                          - generic [ref=e222]:
+                            - generic [ref=e223]: Approve for me
+                            - generic [ref=e230]: 5.6 Sol Extra High
+              - group "Animated Codex pet demo" [ref=e242]:
+                - button "Show next Codex pet. Codey is selected." [ref=e245]:
+                  - generic [ref=e247]: 1/8
+          - region [ref=e248]:
+            - generic [ref=e249]:
+              - generic [ref=e250]:
+                - heading "What’s new" [level=2] [ref=e251]
+                - link "View all updates" [ref=e252] [cursor=pointer]:
+                  - /url: /docs/whats-new
+              - generic [ref=e255]:
+                - generic [ref=e256]:
+                  - time [ref=e257]: July 6–10, 2026
+                  - generic [ref=e261]:
+                    - link [ref=e262] [cursor=pointer]:
+                      - /url: /docs/whats-new#take-on-ambitious-work-with-chatgpt-work
+                      - generic [ref=e263]:
+                        - heading "Take on ambitious work with ChatGPT Work" [level=3] [ref=e264]
+                        - paragraph [ref=e265]: ChatGPT Work can gather context across files and plugins, take action, and produce reviewable deliverables.
+                    - link [ref=e268] [cursor=pointer]:
+                      - /url: /docs/whats-new#choose-the-right-gpt-56-model
+                      - generic [ref=e269]:
+                        - heading "Choose the right GPT-5.6 model" [level=3] [ref=e270]
+                        - paragraph [ref=e271]: Compare Sol for flagship capability, Terra for balanced everyday work, and Luna for speed and lower cost.
+                - generic [ref=e272]:
+                  - time [ref=e273]: June 15–19, 2026
+                  - generic [ref=e276]:
+                    - link [ref=e277] [cursor=pointer]:
+                      - /url: /docs/whats-new#turn-demonstrated-workflows-into-reusable-skills
+                      - generic [ref=e278]:
+                        - heading "Turn demonstrated workflows into reusable skills" [level=3] [ref=e279]
+                        - paragraph [ref=e280]: Record & Replay lets you show Codex a workflow on macOS and turn the demonstration into a reusable skill.
+                    - link [ref=e283] [cursor=pointer]:
+                      - /url: /docs/whats-new#continue-a-task-on-another-host
+                      - generic [ref=e284]:
+                        - heading "Continue a task on another host" [level=3] [ref=e285]
+                        - paragraph [ref=e286]: Task handoff moves a task and its Git state between your local computer and a connected remote host.
+          - navigation "Overview sections" [ref=e289]:
+            - list [ref=e290]:
+              - listitem [ref=e291]:
+                - link "Get started Start with ChatGPT and bring your existing work with you." [ref=e292] [cursor=pointer]:
+                  - /url: /docs/quickstart
+                  - generic [ref=e297]: Get started
+                  - generic [ref=e298]: Start with ChatGPT and bring your existing work with you.
+              - listitem [ref=e301]:
+                - link "Foundations Learn the core patterns for prompting, personalization, and permissions." [ref=e302] [cursor=pointer]:
+                  - /url: /docs/prompting
+                  - generic [ref=e308]: Foundations
+                  - generic [ref=e309]: Learn the core patterns for prompting, personalization, and permissions.
+              - listitem [ref=e312]:
+                - link "Explore Browse updates, models, pricing, and essential terminology." [ref=e313] [cursor=pointer]:
+                  - /url: /docs/whats-new
+                  - generic [ref=e317]: Explore
+                  - generic [ref=e318]: Browse updates, models, pricing, and essential terminology.
+              - listitem [ref=e321]:
+                - link "Available on Choose the ChatGPT or Codex surface that fits your workflow." [ref=e322] [cursor=pointer]:
+                  - /url: /docs/app
+                  - generic [ref=e326]: Available on
+                  - generic [ref=e327]: Choose the ChatGPT or Codex surface that fits your workflow.
+              - listitem [ref=e330]:
+                - link "Releases Follow product changes, feature maturity, and open-source work." [ref=e331] [cursor=pointer]:
+                  - /url: /docs/changelog
+                  - generic [ref=e335]: Releases
+                  - generic [ref=e336]: Follow product changes, feature maturity, and open-source work.
+  - generic:
+    - button "Ask AI" [ref=e339] [cursor=pointer]
+    - dialog [ref=e341]:
+      - banner [ref=e342]:
+        - heading "Docs agent" [level=2] [ref=e343]
+        - generic [ref=e344]:
+          - button "Start a new docs agent thread" [ref=e345] [cursor=pointer]
+          - button "Close docs agent" [ref=e348] [cursor=pointer]
+      - paragraph [ref=e353]: Loading docs agent...
